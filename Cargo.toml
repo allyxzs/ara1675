@@ -1,0 +1,18 @@
+[package]
+name = "ara1675"
+version = "1.0.0"
+edition = "2021"
+description = "ARA 1675 Compost Science Lab - compost ratios, temperature and decomposition lab, no external crates"
+license = "MIT"
+
+[lib]
+name = "ara1675"
+path = "src/lib.rs"
+
+[[bin]]
+name = "ara1675"
+path = "src/main.rs"
+
+[profile.release]
+opt-level = 3
+debug = false
