@@ -1,0 +1,34 @@
+{
+  "items": [
+    {
+      "name": "Thermophilic pile",
+      "value": 62,
+      "secondary": 9
+    },
+    {
+      "name": "Mesophilic pile",
+      "value": 38,
+      "secondary": 21
+    },
+    {
+      "name": "Curing pile",
+      "value": 29,
+      "secondary": 45
+    },
+    {
+      "name": "Leaf mold",
+      "value": 24,
+      "secondary": 90
+    },
+    {
+      "name": "Bokashi bucket",
+      "value": 33,
+      "secondary": 14
+    },
+    {
+      "name": "Vermicompost bin",
+      "value": 26,
+      "secondary": 60
+    }
+  ]
+}
